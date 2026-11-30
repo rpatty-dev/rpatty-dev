@@ -1,3 +1,3 @@
 ### rpatty
 
-Owner of [nitech](https://nitech.dev). 
+Owner of [Percy](https://percyweb.space). 
